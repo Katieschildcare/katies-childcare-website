@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202611271929";
+const ASSET_VERSION = "202611301830";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -85,10 +85,22 @@ const GALLERY = [
 const GALLERY_PREVIEW = 9; // photos shown under "All" before "Show all photos"
 
 // Parent reviews. Only use real quotes, with the parent's permission.
+// quote: the short line shown big; text (optional): the full review, one string per paragraph.
 const REVIEWS = [
-  { quote: "[Add a real quote from a parent here.]", name: "[Parent's first name]", detail: "[e.g. Mum of two]" },
-  { quote: "[Add a real quote from a parent here.]", name: "[Parent's first name]", detail: "[e.g. Dad of one]" },
-  { quote: "[Add a real quote from a parent here.]", name: "[Parent's first name]", detail: "[e.g. Mum of one]" },
+  {
+    quote: "It has been lovely to watch my son grow, develop and become more confident.",
+    text: [
+      "My son started attending Katie’s Childcare at just 13 months old and has since built up to attending five days a week. Choosing a setting for such a young child is a big decision, as you want to feel confident that your little one is safe, happy, loved and receiving the care and attention they deserve.",
+      "Since starting, it has been lovely to watch my son grow, develop and become more confident. At such an important stage in his early development, having a nurturing environment where he can learn, explore, play and build relationships with familiar adults and make friends is incredibly important to me as his mother.",
+      "One of the most important things for me as a parent is knowing that he is happy and well cared for when I am not there. I value the relationships he builds with the staff, especially his key worker Emily, the support they provide with his individual needs and routines, and the opportunities he has to develop new skills and friendships.",
+      "I also appreciate the importance of good communication between nursery and home, keeping me informed about his day, what he has been doing, how he has been getting on and any milestones or achievements.",
+      "Attending Katie’s five days a week means it plays a significant role in his everyday life, so it is important that it feels like a safe, welcoming and positive environment where he is recognised as an individual.",
+      "Overall, I am grateful for the role the nursery plays in his early years and for being part of such an important stage of his childhood. Watching him grow from a 13-month-old baby into a more independent, confident little boy has been a special journey.",
+      "Thank you to the staff who have been part of his journey so far.",
+    ],
+    name: "Chantelle",
+    detail: "Mum, son started at 13 months",
+  },
 ];
 
 document.documentElement.classList.add("js");
@@ -223,7 +235,9 @@ REVIEWS.forEach((r, i) => {
   fig.className = "review reveal";
   fig.style.setProperty("--soft", ["#FFE1F1", "#DDEEFB", "#E4F3D8"][i % 3]);
   fig.style.setProperty("--d", i * 0.06 + "s");
-  fig.innerHTML = `<blockquote>${esc(r.quote)}</blockquote><figcaption>${esc(r.name)} · ${esc(r.detail)}</figcaption>`;
+  if (r.text) fig.classList.add("review-long");
+  const full = r.text ? `<div class="review-text">${r.text.map((p) => `<p>${esc(p)}</p>`).join("")}</div>` : "";
+  fig.innerHTML = `<blockquote>${esc(r.quote)}</blockquote>${full}<figcaption>${esc(r.name)} · ${esc(r.detail)}</figcaption>`;
   reviews.appendChild(fig);
 });
 
