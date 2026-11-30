@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202611301902";
+const ASSET_VERSION = "202611301925";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -98,8 +98,8 @@ const REVIEWS = [
       "Overall, I am grateful for the role the nursery plays in his early years and for being part of such an important stage of his childhood. Watching him grow from a 13-month-old baby into a more independent, confident little boy has been a special journey.",
       "Thank you to the staff who have been part of his journey so far.",
     ],
-    name: "Chantelle",
-    detail: "Mum, son started at 13 months",
+    name: "Mum",
+    detail: "son started at 13 months",
   },
 ];
 
