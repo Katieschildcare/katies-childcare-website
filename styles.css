@@ -410,6 +410,30 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
 .review-text p { margin: 0 0 .9em; }
 .review figcaption { font: 500 .75rem/1.4 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
 
+/* ---------- Extra pages (baby room, funded hours, holiday club) ---------- */
+.page-hero { position: relative; padding: 32px 0 64px; overflow: hidden; }
+@media (min-width: 1024px) { .page-hero { padding: 64px 0 96px; } }
+.page-hero .container { position: relative; }
+.page-hero .display { font-size: clamp(2.6rem, 6.6vw, 5.2rem); max-width: 14em; }
+.crumbs { font: 500 .74rem/1.4 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 28px; }
+.crumbs a { color: inherit; }
+.page-photos { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 760px) { .page-photos { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+.page-photos li { margin: 0; overflow: hidden; border-radius: var(--radius); border: 2.5px solid var(--line); box-shadow: var(--shadow-clay); background: var(--cream-2); }
+.page-photos figure { margin: 0; }
+.page-photos img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.page-photos figcaption { padding: 10px 14px 12px; font: 500 .72rem/1.4 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); background: var(--paper); border-top: 2px solid var(--line); }
+.prose { max-width: 40em; display: grid; gap: 16px; font-size: 1.08rem; color: var(--ink-2); }
+.prose strong, .prose .h2 { color: var(--ink); }
+.prose ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+.prose a, .more-link { color: var(--ink); font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.split { display: grid; gap: 40px; align-items: start; }
+@media (min-width: 960px) { .split { grid-template-columns: 1.1fr .9fr; gap: 56px; } }
+.step-num { font: 700 2.6rem/1 var(--font-display); color: var(--pink-strong); }
+.page-cta { display: grid; gap: 20px; justify-items: start; }
+.more-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; }
+.more-link svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
 /* ---------- Fees ---------- */
 .fees { display: grid; gap: 20px; }
 @media (min-width: 860px) { .fees { grid-template-columns: repeat(3, 1fr); } }

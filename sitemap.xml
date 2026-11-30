@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.katieschildcare.co.uk/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <image:image><image:loc>https://www.katieschildcare.co.uk/assets/team-group.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.katieschildcare.co.uk/assets/gallery/out-garden.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.katieschildcare.co.uk/assets/gallery/sensory-attic.jpg</image:loc></image:image>
@@ -54,5 +54,17 @@
     <image:image><image:loc>https://www.katieschildcare.co.uk/assets/gallery/out-snack-area.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.katieschildcare.co.uk/assets/gallery/ball-pit.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.katieschildcare.co.uk/assets/gallery/sensory-den.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.katieschildcare.co.uk/baby-room.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.katieschildcare.co.uk/funded-childcare.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.katieschildcare.co.uk/holiday-club.html</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
 </urlset>
