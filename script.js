@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202611301942";
+const ASSET_VERSION = "202612021549";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -100,6 +100,28 @@ const REVIEWS = [
     ],
     name: "Mum",
     detail: "son started at 13 months",
+  },
+  {
+    quote: "We couldn’t be happier with the care and attention our little girl receives.",
+    text: [
+      "A fantastic childcare setting! We are so happy that our little girl attends here. She is loved, cared for and looked after so well by every member of staff. Her development is continually encouraged and supported, and it’s lovely to see how much she learns and grows.",
+      "The indoor and outdoor provision is fantastic, offering so many wonderful opportunities for the children to play, explore and learn. We also really appreciate how hard the staff work to accommodate parents’ preferences and routines, whether that’s around naps, food or other individual needs. They genuinely listen and do their best to make sure every child is cared for in a way that works for them.",
+      "We couldn’t be happier with the care and attention our little girl receives. We absolutely love it here!",
+    ],
+    name: "Mum",
+    detail: "little girl at Katie’s",
+  },
+  {
+    quote: "She goes straight in to the room now and waves bye to me confidently.",
+    text: [
+      "My little girl joined here in August and she is thriving here. The staff are very supportive, caring and really care for the wellbeing of the children.",
+      "She goes straight in to the room now and waves bye to me confidently. I also love how many activities they do with the children. She struggles a lot with different sensory exploration and since starting here she’s explored so much and had the support to dive right in with patience!",
+      "I am kept updated throughout the day with updates of what she’s taking interest in, what she’s eaten, slept and overall how her day was. She absolutely loves being in the baby room with so much to explore and a lot of room to play in. She also loves the garden with so much to do to keep busy (she particularly loves the swings).",
+      "I feel very reassured knowing my daughter is looked after by the wonderful staff and I very much appreciate that the nursery understand she may need some additional help with her development, which we communicate about regularly.",
+      "Thank you ❤️",
+    ],
+    name: "Mum",
+    detail: "little girl in the baby room since August",
   },
 ];
 
@@ -235,8 +257,9 @@ REVIEWS.forEach((r, i) => {
   fig.className = "review reveal";
   fig.style.setProperty("--soft", ["#FFE1F1", "#DDEEFB", "#E4F3D8"][i % 3]);
   fig.style.setProperty("--d", i * 0.06 + "s");
-  if (r.text) fig.classList.add("review-long");
-  const full = r.text ? `<div class="review-text">${r.text.map((p) => `<p>${esc(p)}</p>`).join("")}</div>` : "";
+  const full = r.text
+    ? `<details class="review-more"><summary>Read the full review</summary><div class="review-text">${r.text.map((p) => `<p>${esc(p)}</p>`).join("")}</div></details>`
+    : "";
   fig.innerHTML = `<blockquote>${esc(r.quote)}</blockquote>${full}<figcaption>${esc(r.name)} · ${esc(r.detail)}</figcaption>`;
   reviews.appendChild(fig);
 });
