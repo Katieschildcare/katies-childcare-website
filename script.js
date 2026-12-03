@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202612031000";
+const ASSET_VERSION = "202612031852";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -132,6 +132,18 @@ const REVIEWS = [
     ],
     name: "Parent",
     detail: "daughter started in the baby room at 9 months",
+  },
+  {
+    quote: "She happily reaches out to them each morning, which is the biggest reassurance we could ask for.",
+    text: [
+      "Choosing a nursery is such a big decision, but from the moment our daughter started here, we knew she was in the best hands.",
+      "The staff have been amazing throughout her journey. They are caring, kind, and genuinely invested in every child’s wellbeing. In those early days, they took a truly baby-centred approach, getting to know our daughter as an individual and supporting her transition at her own pace. Their patience, reassurance, and understanding made such a difference to both her and us as parents.",
+      "The relationships she has built with the staff are so special, and it’s obvious how much they genuinely care for her. She happily reaches out to them each morning, which is the biggest reassurance we could ask for. They really listen to her, understand her as an individual, and adapt their care to suit her communication and needs. She absolutely loves going to nursery every day and is now so settled that some days she doesn’t want to leave!",
+      "Communication has always been excellent. The team are responsive, approachable, and open to learning and reflecting, which shows their commitment to continually providing the very best care.",
+      "We are incredibly grateful for everything they do. Knowing our daughter is safe, happy, loved, and thriving while she’s there means the world to us. We couldn’t recommend this nursery more highly.",
+    ],
+    name: "Parents",
+    detail: "daughter at Katie’s",
   },
 ];
 
