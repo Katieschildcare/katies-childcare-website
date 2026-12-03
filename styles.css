@@ -394,7 +394,7 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
 .sub-head { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 28px; }
 .sub-head em { color: var(--pink-strong); }
 .reviews { display: grid; gap: 20px; align-items: start; }
-@media (min-width: 860px) { .reviews { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 760px) { .reviews { grid-template-columns: repeat(2, 1fr); } }
 .review {
   position: relative; margin: 0; padding: 28px 26px 24px;
   background: var(--soft); border: 2.5px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-clay);

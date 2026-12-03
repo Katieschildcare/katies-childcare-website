@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202612021552";
+const ASSET_VERSION = "202612031000";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -122,6 +122,16 @@ const REVIEWS = [
     ],
     name: "Mum",
     detail: "little girl in the baby room since August",
+  },
+  {
+    quote: "She adored her key worker Megan and it was lovely to see their bond form over the months.",
+    text: [
+      "She settled in really well from the age of 9 months into the new baby room, which is a wonderful room with lots of resources. She adored her key worker Megan and it was lovely to see their bond form over the months.",
+      "She has now transitioned well into the toddler room with the help of all the staff. She loves the garden and the children are very lucky to have such a great space to enjoy.",
+      "It shows when dropping her off that she is comfortable with all staff members and very much enjoys her time at Katie’s Childcare.",
+    ],
+    name: "Parent",
+    detail: "daughter started in the baby room at 9 months",
   },
 ];
 
