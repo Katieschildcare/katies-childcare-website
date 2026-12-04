@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202612031852";
+const ASSET_VERSION = "202612041820";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -144,6 +144,18 @@ const REVIEWS = [
     ],
     name: "Parents",
     detail: "daughter at Katie’s",
+  },
+  {
+    quote: "Leaving your child in someone else’s care is never an easy thing, but the team have made that experience so much easier for us.",
+    text: [
+      "We honestly couldn’t speak more highly of Katie’s Childcare. From the moment our son started, we have felt so welcomed, supported and reassured that he is in the best possible hands.",
+      "The staff are absolutely wonderful. They are so caring, patient, attentive and genuinely invested in the children. It’s clear to see how much love and dedication goes into everything they do, and it means so much to us as parents knowing that our little boy is not only being looked after but is also happy, safe and encouraged to learn and develop.",
+      "He has come on so much since starting nursery, and it’s lovely to see how much he enjoys his time there. The activities, experiences and opportunities they provide are fantastic, and we really appreciate all the effort that goes into making every day special for the children.",
+      "Leaving your child in someone else’s care is never an easy thing, but the team have made that experience so much easier for us. We have complete confidence in them and are so grateful for everything they do.",
+      "A huge thank you to the whole team for all the love, care and happiness you give our little boy. We feel incredibly lucky to have found such a wonderful nursery and would recommend it to any parent without hesitation.",
+    ],
+    name: "Parents",
+    detail: "little boy at Katie’s",
   },
 ];
 
