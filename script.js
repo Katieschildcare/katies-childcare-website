@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202612041820";
+const ASSET_VERSION = "202612051659";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -18,6 +18,7 @@ const TEAM = [
   { first: "Megan",  last: "Mactavish", img: "megan" },
   { first: "Mylie",  last: "Hall",      img: "mylie" },
   { first: "Vikki",  last: "Fitch",     img: "vikki" },
+  { first: "Hannah", last: "Johnson",   img: "hannah" },
 ];
 
 // Nursery photos for the gallery. Put the image files in assets/gallery/ and list them here.
