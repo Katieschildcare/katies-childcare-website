@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202612092247";
+const ASSET_VERSION = "202612092259";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -33,7 +33,7 @@ const GALLERY_AREAS = [
 ];
 const GALLERY = [
   { area: "outside", src: "assets/gallery/out-garden.jpg",          caption: "Our garden", alt: "Wide view of the nursery garden with artificial grass, a climbing frame, slides and ride-on toys in front of the barn" },
-  { area: "sensory", src: "assets/gallery/sensory-attic.jpg",       caption: "Sensory and movement attic", alt: "Attic playroom with a small trampoline, spinning seats, a rocker, a light box and a hanging sensory swing" },
+  { area: "sensory", src: "assets/gallery/sensory-attic.jpg",       caption: "Our sensory room", alt: "Our sensory room in the attic, with a small trampoline, spinning seats, a rocker, a light box and a hanging sensory swing" },
   { area: "baby",    src: "assets/gallery/baby-den.jpg",            caption: "Cosy den", alt: "Soft den in the baby room with a grey canopy, cushions, a rug and a bookshelf" },
   { area: "big",     src: "assets/gallery/big-home-corner.jpg",     caption: "Home corner", alt: "Play kitchen with a toy oven, microwave, telephone and a table set with play food" },
   { area: "outside", src: "assets/gallery/out-gazebo.jpg",          caption: "The gazebo", alt: "Large wooden gazebo with a slate roof and picket fence beside the garden" },
@@ -81,7 +81,7 @@ const GALLERY = [
   { area: "outside", src: "assets/gallery/out-pump-play.jpg",       caption: "Pump and play", alt: "Wooden water play bench with green bowls, a hand pump and watering cans" },
   { area: "outside", src: "assets/gallery/out-snack-area.jpg",      caption: "Outdoor snack area", alt: "Small yellow table and chairs next to a child-height sink in the garden" },
   { area: "sensory", src: "assets/gallery/ball-pit.jpg",            caption: "Ball pit and climbing", alt: "Ball pit full of colourful balls next to soft climbing blocks and ramps" },
-  { area: "sensory", src: "assets/gallery/sensory-den.jpg",         caption: "Our sensory den", alt: "Dark sensory den with colourful fairy lights, a bubble tube, a cosy chair and picture books" },
+  { area: "sensory", src: "assets/gallery/sensory-den.jpg",         caption: "Sensory room lights", alt: "The sensory room with the lights down: colourful fairy lights, a bubble tube, a cosy chair and picture books" },
 ];
 const GALLERY_PREVIEW = 9; // photos shown under "All" before "Show all photos"
 
