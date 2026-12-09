@@ -272,7 +272,7 @@ em { font-family: var(--font-serif); font-style: italic; font-weight: 400; lette
 
 /* ---------- Rooms ---------- */
 .rooms { display: grid; gap: 20px; }
-@media (min-width: 960px) { .rooms { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 760px) { .rooms { grid-template-columns: repeat(2, 1fr); } }
 .room {
   display: grid; gap: 20px; align-content: start;
   padding: 28px; background: var(--paper);

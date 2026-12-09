@@ -1,5 +1,5 @@
 // Bumped by tools/bump-version.ps1 on every update so browsers fetch fresh pictures.
-const ASSET_VERSION = "202612051712";
+const ASSET_VERSION = "202612092247";
 const v = (path) => `${path}?v=${ASSET_VERSION}`;
 
 // The contact form opens the visitor's email app with their message addressed here.
@@ -8,9 +8,9 @@ const CONTACT_EMAIL = "katieschildcare1977@gmail.com";
 // Team members. Add a "role" to any person and it will show under their name.
 const TEAM = [
   { first: "Katie",  last: "Peace",     img: "katie",      role: "Owner" },
-  { first: "Emily",  last: "Tilbrook",  img: "emily",      role: "Room leader · Tiny Treasures" },
-  { first: "Chloe",  last: "Day",       img: "chloe-day",  role: "Room leader · Little Gems" },
-  { first: "Gemma",  last: "Dodd",      img: "gemma",      role: "Room leader · Shining Stars" },
+  { first: "Emily",  last: "Tilbrook",  img: "emily",      role: "Room leader · Baby room" },
+  { first: "Chloe",  last: "Day",       img: "chloe-day",  role: "Room leader · Toddler & pre-school" },
+  { first: "Gemma",  last: "Dodd",      img: "gemma" },
   { first: "Kasey",  last: "Peace",     img: "kasey" },
   { first: "Chloe",  last: "Dack",      img: "chloe-dack" },
   { first: "Edwina", last: "Thorpe",    img: "edwina" },
